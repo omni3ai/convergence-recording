@@ -6,4 +6,4 @@ This document exists only to record GitHub responses. It is deleted afterwards.
 
 ## Pricing
 
-The plan costs twelve units a month.
+The plan costs twelve units a month, billed yearly.
