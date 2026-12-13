@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Recording only.
+Recording only, for run C.
 
 ## Pricing
 
