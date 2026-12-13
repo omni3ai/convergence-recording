@@ -6,4 +6,4 @@ Recording only.
 
 ## Pricing
 
-Ten units a month.
+Eleven units a month.
